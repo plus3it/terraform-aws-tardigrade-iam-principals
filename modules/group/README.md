@@ -7,25 +7,24 @@ Terraform module to create IAM groups
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.2 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6 |
 
 ## Resources
 
-| Name | Type |
-|------|------|
+No resources.
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_name"></a> [name](#input\_name) | Name of the IAM group | `string` | n/a | yes |
 | <a name="input_depends_on_users"></a> [depends\_on\_users](#input\_depends\_on\_users) | List of users created in the same tfstate. Used to manage resource cycles on user membership and work around for\_each limitations | `list(string)` | `[]` | no |
 | <a name="input_inline_policies"></a> [inline\_policies](#input\_inline\_policies) | Schema list of IAM Group inline policies, including `name` and `policy` | <pre>list(object({<br/>    name   = string<br/>    policy = string<br/>  }))</pre> | `[]` | no |
@@ -36,7 +35,7 @@ Terraform module to create IAM groups
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_group"></a> [group](#output\_group) | IAM group resource |
 | <a name="output_group_memberships"></a> [group\_memberships](#output\_group\_memberships) | IAM group membership resources |
 | <a name="output_inline_policies"></a> [inline\_policies](#output\_inline\_policies) | IAM inline policy attachment resources |

@@ -7,26 +7,26 @@ Terraform module to create IAM users
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.2 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6 |
 
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [aws_iam_policy.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy) | data source |
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_name"></a> [name](#input\_name) | Name of the IAM user | `string` | n/a | yes |
 | <a name="input_access_keys"></a> [access\_keys](#input\_access\_keys) | Schema list of IAM access key attributes, including the access key `name`, `status`, and `pgp_key` | <pre>list(object({<br/>    name    = string<br/>    status  = optional(string)<br/>    pgp_key = optional(string)<br/>  }))</pre> | `[]` | no |
 | <a name="input_force_destroy"></a> [force\_destroy](#input\_force\_destroy) | When destroying this user, destroy even if it has non-Terraform-managed IAM access keys, login profile or MFA devices. Without `force_destroy` a user with non-Terraform-managed access keys and login profile will fail to be destroyed | `bool` | `null` | no |
@@ -39,7 +39,7 @@ Terraform module to create IAM users
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_access_keys"></a> [access\_keys](#output\_access\_keys) | IAM access key resources |
 | <a name="output_inline_policies"></a> [inline\_policies](#output\_inline\_policies) | IAM inline policy attachment resources |
 | <a name="output_managed_policies"></a> [managed\_policies](#output\_managed\_policies) | IAM managed policy attachment resources |

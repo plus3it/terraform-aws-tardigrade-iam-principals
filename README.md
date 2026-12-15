@@ -24,7 +24,7 @@ make mockstack/clean
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.2 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6 |
 
@@ -39,7 +39,7 @@ No resources.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_groups"></a> [groups](#input\_groups) | Schema list of IAM groups | <pre>list(object({<br/>    name       = string<br/>    path       = optional(string)<br/>    user_names = optional(list(string), [])<br/>    inline_policies = optional(list(object({<br/>      name   = string<br/>      policy = string<br/>    })), [])<br/>    managed_policies = optional(list(object({<br/>      name = string<br/>      arn  = optional(string)<br/>    })), [])<br/>  }))</pre> | `[]` | no |
 | <a name="input_policies"></a> [policies](#input\_policies) | Schema list of policy objects | <pre>list(object({<br/>    name        = string<br/>    policy      = string<br/>    description = optional(string)<br/>    path        = optional(string)<br/>    tags        = optional(map(string))<br/>  }))</pre> | `[]` | no |
 | <a name="input_policy_documents"></a> [policy\_documents](#input\_policy\_documents) | Schema list of IAM policy documents | `any` | `[]` | no |
@@ -49,7 +49,7 @@ No resources.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_groups"></a> [groups](#output\_groups) | IAM group resources |
 | <a name="output_policies"></a> [policies](#output\_policies) | IAM managed policy resources |
 | <a name="output_policy_documents"></a> [policy\_documents](#output\_policy\_documents) | IAM managed policy resources |
